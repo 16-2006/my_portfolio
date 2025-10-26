@@ -1,0 +1,28 @@
+#resume {
+  background-color: #ffffff;
+  margin: 30px 0;
+  padding: 60px 100px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+#resume h2 {
+  color: #1f3c88;
+  margin-bottom: 20px;
+}
+
+.resume-btn {
+  display: inline-block;
+  background-color: #2e4da7;
+  color: white;
+  text-decoration: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: background-color 0.3s;
+}
+
+.resume-btn:hover {
+  background-color: #1b3373;
+}
